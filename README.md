@@ -1,6 +1,7 @@
 Hi, I'm Kushal 👋
 
 Data Analyst
+
 Aspiring Data Analyst with skills in Excel, SQL, Power BI, Tableau, and Python.
 
 Skills
